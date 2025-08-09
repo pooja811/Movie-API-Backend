@@ -1,0 +1,62 @@
+server:
+  port: 8081
+
+spring:
+  datasource:
+    username: root
+    password: root
+    url: jdbc:mysql://localhost:3306/movies
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: "pmore000000@gmail.com"
+    password: "20517091"
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+project:
+  poster: posters/
+
+base:
+  url: "http://localhost:8081"
+
+
+#  spring.application.name=User-Service
+#
+#  server.port=7001
+#
+#  spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+#
+#  # Hibernate Configuration
+#  spring.jpa.hibernate.ddl-auto=update
+#  #spring.jpa.database-platform=org.hibernate.dialect.MySQLDialect
+#
+#  # Show SQL queries in the console (optional for debugging)
+#  spring.jpa.show-sql=true
+#  spring.jpa.properties.hibernate.format_sql=true
+#
+#  eureka.client.service-url.defaultZone= http://localhost:7000/eureka
+#  eureka.client.register-with-eureka=true
+#  eureka.client.fetch-registry=true
+#  #actuator configurations
+#  #management.endpoints.web.base-path=/details
+#  management.endpoints.web.exposure.include=*
+#  management.endpoint.health.show-details=always
+
+
+
